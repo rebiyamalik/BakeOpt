@@ -23,3 +23,6 @@ Live project: https://bakeopt.vercel.app
 
 ## Cinematic 3D lab and mathematical walkthrough
 The production diorama auto-orbits, supports drag, zoom and camera reset, and presents live quantities. Switch to the 3D objective surface to visualize the objective height over the feasible polygon. The mathematical walkthrough dynamically derives decision variables, revenues and margins, constraints, Cramer's rule intersection, all objective values, slack, sensitivity and a nonnegative KKT certificate. The presentation guide includes a live demo sequence and viva questions. Reduced-motion preferences disable automatic rotation by default.
+
+## Animated process
+Choose Baking process in the 3D studio. The six-stage, auto-playing 3D sequence covers ingredients and weighing, mixing and kneading, shaping and filling trays, oven baking, cooling and packaging, and customer delivery. Pause or select a stage manually and orbit/zoom the illustrative production floor. Actual model values for flour, oven-hours and delivered batch equivalents automatically update with the optimal solution. The stages are illustrative, not a timed production schedule: oven capacity represents aggregate oven-hours across available equipment.
