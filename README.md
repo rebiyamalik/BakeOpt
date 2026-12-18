@@ -20,3 +20,6 @@ Interactive feasible region; change costs, prices, resources, and demand; switch
 Static HTML site; deploy the repository on Vercel as Framework Preset "Other". No build command or dependencies required; root directory is repository root.
 
 Live project: https://bakeopt.vercel.app
+
+## Cinematic 3D lab and mathematical walkthrough
+The production diorama auto-orbits, supports drag, zoom and camera reset, and presents live quantities. Switch to the 3D objective surface to visualize the objective height over the feasible polygon. The mathematical walkthrough dynamically derives decision variables, revenues and margins, constraints, Cramer's rule intersection, all objective values, slack, sensitivity and a nonnegative KKT certificate. The presentation guide includes a live demo sequence and viva questions. Reduced-motion preferences disable automatic rotation by default.
